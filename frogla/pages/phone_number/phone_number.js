@@ -1,0 +1,40 @@
+Page({
+  data:{
+    phone_numbers: [
+      {
+        id:"num-1",
+        organization:"王老师电话",
+        num:"1287454"
+      },{
+        id:"num-2",
+        organization:"李老师电话",
+        num:"115165119"
+      },{
+        id:"num-3",
+        organization:"柳老师电话",
+        num:"12145640"
+      },{
+        id:"num-4",
+        organization:"宏老师电话",
+        num:"96215151777"
+      },{
+        id:"num-5",
+        organization:"刘老师电话",
+        num:"87855211"
+      },{
+        id:"num-6",
+        organization:"郝老师电话",
+        num:"88071861"
+      },{
+        id:"num-7",
+        organization:"力老师电话",
+        num:"87697070"
+      }]
+  },
+  call:function(e){
+    var phone_num = e.target.dataset.phoneNum;
+    wx.makePhoneCall({
+      phoneNumber: phone_num
+    })
+  }
+})

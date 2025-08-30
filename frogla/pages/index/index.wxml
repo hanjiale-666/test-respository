@@ -1,0 +1,51 @@
+<!--index.wxml-->
+<swiper indicator-dots="{{indicatorDots}}"
+  autoplay="{{autoplay}}" interval="{{interval}}" duration="{{duration}}" style="height:360rpx">
+  <block wx:for="{{imgUrls}}">
+    <swiper-item>
+      <image src="{{item}}" class="slide-image"/>
+    </swiper-item>
+  </block>
+</swiper>
+<view class="main">  
+  <view class="itemButton notice" bindtap='notice' >
+    <text style="background-size: 100% 100%;  background-image: url('../../images/simiao.png');width:50%;height:50%;"></text>
+      <text>知识点</text>
+  </view>
+  <view class="itemButton notice" bindtap='notice' >
+    <text style="background-size: 100% 100%;  background-image: url('../../images/foshi.png');width:50%;height:50%;"></text>
+      <text>通知公告</text>
+  </view>
+  <view class="itemButton notice" bindtap='survey' >
+    <text style="background-size: 100% 100%;  background-image: url('../../images/fojing.png');width:50%;height:50%;"></text>
+      <text>问卷调查</text>
+  </view>
+  <view class="itemButton notice" bindtap='notice' >
+    <text style="background-size: 100% 100%;  background-image: url('../../images/foshi.png');width:50%;height:50%;"></text>
+      <text>新闻公告</text>
+  </view>
+  <view class="itemButton repairs" bindtap='repairs'>
+    <text style="background-size: 100% 100%;  background-image: url('../../images/yigong.png');width:50%;height:50%;"></text>
+      <text>教师评价</text>
+  </view>
+  <view class="itemButton suggest" bindtap='goods'>
+    <text style="background-size: 100% 100%;  background-image: url('../../images/fashi1.png');width:50%;height:50%;"></text>
+      <text>师生交流</text>
+  </view>
+  <view class="itemButton post" bindtap='pay'>
+    <text style="background-size: 100% 100%;  background-image: url('../../images/gongde.png');width:50%;height:50%;"></text>
+      <text>考试成绩</text>
+  </view>
+  <view class="itemButton suggest" bindtap='notice'>
+    <text style="background-size: 100% 100%;  background-image: url('../../images/fashi.png');width:50%;height:50%;"></text>
+      <text>交流结果</text>
+  </view>
+  
+  <view class="itemButton more" >
+      <text class="iconfont icon-gengduo"></text>
+  </view>
+  <view class="itemButton more-and-more" >
+      <!--<text class="header-container1"></text>
+      <text>功德确定提交</text>-->
+  </view>
+</view>

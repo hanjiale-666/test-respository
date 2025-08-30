@@ -1,0 +1,15 @@
+<view class="tab-right">
+			<form bindsubmit="pay">
+				<view class="main">
+					<view class="profile-items">
+						<text class="word">用户</text>
+						<input name="itemName" focus="true" />
+					</view>
+					<view class="profile-items">
+						<text class="word">分数</text>
+						<input name="payment" maxlength="11" type="number" />
+					</view>
+				</view>
+				<button form-type="submit"> 确定提交 </button>
+			</form>
+    </view>

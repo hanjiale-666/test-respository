@@ -1,0 +1,8 @@
+{
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black",
+  "navigationBarTitleText": "我的提交",
+  "backgroundTextStyle": "dark",
+  "backgroundColor": "#FFFFFF",
+  "enablePullDownRefresh": true
+}
